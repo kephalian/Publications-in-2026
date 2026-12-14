@@ -1,0 +1,11 @@
+@article{Rajamani2026,
+  author    = {Rajamani, Santhosh Kumar and Deshmukh, Prasad and Iyer, Radha Srinivasan and Lalwani, Lajwanti and Garje, Ashok and Kotnis, Devdatt P.},
+  title     = {Simulation-Based Training for Otorhinolaryngology Procedures: A Systematic Review and Meta-analysis with Implications for Cost-Effective Implementation in Resource-Constrained Environments},
+  journal   = {Indian Journal of Otolaryngology and Head \& Neck Surgery},
+  year      = {2026},
+  issn      = {0973-7707},
+  doi       = {10.1007/s12070-026-06801-4},
+  url       = {https://doi.org/10.1007/s12070-026-06801-4},
+  publisher = {Springer India},
+  note      = {Received 06 April 2026; Accepted 21 July 2026; Published online 12 August 2026}
+}
