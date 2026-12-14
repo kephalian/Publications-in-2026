@@ -3,7 +3,7 @@ Publications done in the year 2026
 
 
 
-![Alt text](screenshot.png)
+![Alt text](file_000000003db48208b3d5eab4c02faed8.png)
 
 
 
